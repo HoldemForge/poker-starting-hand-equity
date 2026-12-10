@@ -93,6 +93,8 @@ git diff --stat data/                # 沒有任何變化：數字逐位元組�
 
 算勝率時會用上除一個以外的全部 CPU 核心；算「後面有人更強」只用一個核心。
 
+發新版：改 `package.json` 裡的版本號，推一個 `vX.Y.Z` 版本標記，GitHub Actions 會跑完自檢並透過可信發布（Trusted Publishing，不存任何權杖）把套件暫存到 npm，維護者在 npmjs.com 上確認後正式發布。
+
 ## 許可
 
 MIT。資料隨便用；如果方便，請附上這個儲存庫或[勝率表](https://holdemforge.com/zh-hant/poker-starting-hand-chart/)的連結。
