@@ -3,6 +3,7 @@
 **Preflop all-in equity of every Texas Hold'em and Short Deck starting hand at 2 to 9 players, accurate to ±0.05 percentage points, plus the chance that someone still to act holds a better hand.**
 As CSV files, and as a small npm package that looks the numbers up. The script that produced them is included and reproduces them exactly.
 
+[![CI](https://github.com/HoldemForge/poker-starting-hand-equity/actions/workflows/ci.yml/badge.svg)](https://github.com/HoldemForge/poker-starting-hand-equity/actions/workflows/ci.yml)
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)
 

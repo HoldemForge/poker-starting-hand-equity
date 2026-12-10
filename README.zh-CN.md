@@ -3,6 +3,7 @@
 **德州扑克和短牌每一手起手牌在 2 到 9 人桌的翻牌前全押胜率，误差不超过 ±0.05 个百分点；另有「后面还没行动的人里，有人拿着比你好的牌」的概率。**
 数据是 CSV 表格，也打包成一个查表用的 npm 包。生成数据的脚本一起开源，重跑得到的数一模一样。
 
+[![CI](https://github.com/HoldemForge/poker-starting-hand-equity/actions/workflows/ci.yml/badge.svg)](https://github.com/HoldemForge/poker-starting-hand-equity/actions/workflows/ci.yml)
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)
 
