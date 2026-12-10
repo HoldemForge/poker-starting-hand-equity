@@ -4,6 +4,7 @@
 数据是 CSV 表格，也打包成一个查表用的 npm 包。生成数据的脚本一起开源，重跑得到的数一模一样。
 
 [![CI](https://github.com/HoldemForge/poker-starting-hand-equity/actions/workflows/ci.yml/badge.svg)](https://github.com/HoldemForge/poker-starting-hand-equity/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/poker-starting-hand-equity.svg)](https://www.npmjs.com/package/poker-starting-hand-equity)
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)
 

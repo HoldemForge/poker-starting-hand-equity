@@ -4,6 +4,7 @@
 As CSV files, and as a small npm package that looks the numbers up. The script that produced them is included and reproduces them exactly.
 
 [![CI](https://github.com/HoldemForge/poker-starting-hand-equity/actions/workflows/ci.yml/badge.svg)](https://github.com/HoldemForge/poker-starting-hand-equity/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/poker-starting-hand-equity.svg)](https://www.npmjs.com/package/poker-starting-hand-equity)
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)
 
