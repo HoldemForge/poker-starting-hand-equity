@@ -1,0 +1,56 @@
+{
+  "name": "poker-starting-hand-equity",
+  "version": "1.0.0",
+  "description": "Preflop all-in equity of every Texas Hold'em and Short Deck starting hand at 2 to 9 players, accurate to ±0.05 points, plus the chance that someone behind you holds a better hand. A lookup table, no simulation at run time.",
+  "keywords": [
+    "poker",
+    "texas-holdem",
+    "holdem",
+    "short-deck",
+    "starting-hands",
+    "preflop",
+    "equity",
+    "hand-ranking",
+    "poker-odds",
+    "dataset"
+  ],
+  "license": "MIT",
+  "author": "HoldemForge <hello@holdemforge.com> (https://holdemforge.com)",
+  "homepage": "https://holdemforge.com/poker-starting-hand-chart/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HoldemForge/poker-starting-hand-equity.git"
+  },
+  "bugs": {
+    "url": "https://github.com/HoldemForge/poker-starting-hand-equity/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./data/*": "./data/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "data/*.csv"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node --test",
+    "compute": "node scripts/compute.mjs"
+  },
+  "devDependencies": {
+    "holdem-core": "0.4.0"
+  }
+}
