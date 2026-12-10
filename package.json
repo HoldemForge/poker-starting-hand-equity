@@ -1,6 +1,6 @@
 {
   "name": "poker-starting-hand-equity",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Preflop all-in equity of every Texas Hold'em and Short Deck starting hand at 2 to 9 players, accurate to ±0.05 points, plus the chance that someone behind you holds a better hand. A lookup table, no simulation at run time.",
   "keywords": [
     "poker",
