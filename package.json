@@ -48,6 +48,7 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "test": "node scripts/build.mjs && node --test",
+    "prepublishOnly": "npm test",
     "compute": "node scripts/compute.mjs"
   },
   "devDependencies": {

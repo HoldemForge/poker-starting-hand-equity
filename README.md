@@ -93,6 +93,8 @@ git diff --stat data/                # nothing changed: the same numbers, byte f
 
 The equity step uses every core but one; the behind step uses one core.
 
+Releases: bump the version in `package.json`, push a `vX.Y.Z` tag, and GitHub Actions runs the checks and stages the package on npm through Trusted Publishing (no token stored anywhere); a maintainer approves it on npmjs.com.
+
 ## Licence
 
 MIT. Use the numbers anywhere; a link back to this repository or to the [chart](https://holdemforge.com/poker-starting-hand-chart/) is appreciated.
