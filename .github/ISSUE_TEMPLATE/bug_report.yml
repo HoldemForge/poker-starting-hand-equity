@@ -1,0 +1,37 @@
+name: Bug report
+description: Something is wrong or does not work
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. Please check the [open issues](https://github.com/HoldemForge/poker-starting-hand-equity/issues) first.
+        > English or Chinese (简体 / 繁體) are both fine. 中文也可以。
+  - type: input
+    id: version
+    attributes:
+      label: Version or file
+      placeholder: "1.0.1, data/holdem-equity.csv"
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Which numbers
+      description: Game, hand, number of players (and players behind, for the "behind" files).
+      placeholder: "Hold'em, 87s, 6 players"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected, and where it comes from
+      description: Another calculator, a published table or your own simulation, with its settings.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What the dataset says
+    validations:
+      required: true
