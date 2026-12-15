@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The project follows [Se
 
 [简体中文](CHANGELOG.zh-CN.md) · [繁體中文](CHANGELOG.zh-Hant.md)
 
+## 1.0.2 — documentation
+
+- Data unchanged: every CSV and JSON file is byte for byte the same as in 1.0.0.
+- The npm page now shows the English README; the Simplified and Traditional Chinese READMEs are renamed `README_zh-CN.md` and `README_zh-Hant.md`.
+- README: link to the copy of the dataset on Hugging Face.
+
 ## 1.0.1 — release pipeline
 
 - Data unchanged: every CSV and JSON file is byte for byte the same as in 1.0.0.

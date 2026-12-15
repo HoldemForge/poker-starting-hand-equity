@@ -10,7 +10,9 @@ As CSV files, and as a small npm package that looks the numbers up. The script t
 
 **See it as a chart:** the free [Poker Starting Hand Chart](https://holdemforge.com/poker-starting-hand-chart/) shows these numbers as a heat map and a sortable ranking, seat by seat.
 
-[简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
+**Also on Hugging Face:** [HoldemForge/poker-starting-hand-equity](https://huggingface.co/datasets/HoldemForge/poker-starting-hand-equity), where every CSV file can be browsed in the dataset viewer.
+
+[简体中文](README_zh-CN.md) · [繁體中文](README_zh-Hant.md)
 
 | Hand | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|

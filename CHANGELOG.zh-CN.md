@@ -2,6 +2,12 @@
 
 本项目所有值得一提的改动都记在这里，版本号遵循[语义化版本](https://semver.org/lang/zh-CN/)。`data/` 里的数字从 1.0.0 起没有变过。[English](CHANGELOG.md) · [繁體中文](CHANGELOG.zh-Hant.md)
 
+## 1.0.2 — 文档
+
+- 数据不变：所有 CSV 和 JSON 文件与 1.0.0 逐字节相同。
+- npm 页面改为显示英文说明；简体、繁体中文说明改名为 `README_zh-CN.md`、`README_zh-Hant.md`。
+- README：加 Hugging Face 上这份数据集的链接。
+
 ## 1.0.1 — 发版流程
 
 - 数据不变：所有 CSV 和 JSON 文件与 1.0.0 逐字节相同。

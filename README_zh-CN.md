@@ -10,7 +10,9 @@
 
 **直接看表：**免费的[德州扑克起手牌胜率表](https://holdemforge.com/zh/poker-starting-hand-chart/)把这些数画成热力图和可排序的排名表，还能按位置看。
 
-[English](README.md) · [繁體中文](README.zh-Hant.md)
+**Hugging Face 上也有：**[HoldemForge/poker-starting-hand-equity](https://huggingface.co/datasets/HoldemForge/poker-starting-hand-equity)，每个 CSV 文件都能在网页上直接浏览。
+
+[English](README.md) · [繁體中文](README_zh-Hant.md)
 
 | 手牌 | 2 人 | 3 人 | 4 人 | 5 人 | 6 人 | 7 人 | 8 人 | 9 人 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
