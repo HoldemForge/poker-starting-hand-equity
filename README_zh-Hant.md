@@ -12,6 +12,8 @@
 
 **Hugging Face 上也有：**[HoldemForge/poker-starting-hand-equity](https://huggingface.co/datasets/HoldemForge/poker-starting-hand-equity)，每個 CSV 檔案都能在網頁上直接瀏覽。
 
+**Kaggle 上也有：**[holdemforge/poker-starting-hand-equity](https://www.kaggle.com/datasets/holdemforge/poker-starting-hand-equity)。
+
 [English](README.md) · [简体中文](README_zh-CN.md)
 
 | 手牌 | 2 人 | 3 人 | 4 人 | 5 人 | 6 人 | 7 人 | 8 人 | 9 人 |

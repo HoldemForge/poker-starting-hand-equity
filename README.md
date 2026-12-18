@@ -12,6 +12,8 @@ As CSV files, and as a small npm package that looks the numbers up. The script t
 
 **Also on Hugging Face:** [HoldemForge/poker-starting-hand-equity](https://huggingface.co/datasets/HoldemForge/poker-starting-hand-equity), where every CSV file can be browsed in the dataset viewer.
 
+**And on Kaggle:** [holdemforge/poker-starting-hand-equity](https://www.kaggle.com/datasets/holdemforge/poker-starting-hand-equity).
+
 [简体中文](README_zh-CN.md) · [繁體中文](README_zh-Hant.md)
 
 | Hand | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
