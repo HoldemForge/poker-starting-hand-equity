@@ -49,7 +49,8 @@
     "build": "node scripts/build.mjs",
     "test": "node scripts/build.mjs && node --test",
     "prepublishOnly": "npm test",
-    "compute": "node scripts/compute.mjs"
+    "compute": "node scripts/compute.mjs",
+    "heatmap": "node scripts/heatmap.mjs"
   },
   "devDependencies": {
     "holdem-core": "0.4.0"

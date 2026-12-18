@@ -30,6 +30,17 @@ As CSV files, and as a small npm package that looks the numbers up. The script t
 
 *Equity in percent, Texas Hold'em, by number of players at the table. All 169 hands are in the files.*
 
+<p><img src="docs/holdem-equity-9.svg" alt="Heat map of preflop all-in equity for all 169 Texas Hold'em starting hands at a nine-player table" width="750"></p>
+
+*Heat map, nine players: the darker the cell, the stronger the hand at that table size; suited hands sit above the diagonal, offsuit hands below. Redraw it with `npm run heatmap`.*
+
+<details>
+<summary>Heads-up heat map</summary>
+
+<p><img src="docs/holdem-equity-2.svg" alt="Heat map of preflop all-in equity for all 169 Texas Hold'em starting hands, heads-up" width="750"></p>
+
+</details>
+
 ## What's in it
 
 | File | What it holds |
@@ -40,7 +51,27 @@ As CSV files, and as a small npm package that looks the numbers up. The script t
 | `data/raw/*.json` | the script's full output, unrounded |
 | `scripts/compute.mjs` | the script that made them |
 
-Columns of the equity files: `players, rank, hand, equity_pct, win_pct, tie_pct, margin95_pct, deals`, one row per hand, strongest first within each table size. The behind files: `players, hand, players_behind, someone_behind_better_pct`.
+**Equity files** (`holdem-equity.csv`, `short-deck-equity.csv`): one row per hand and table size, strongest first within each table size.
+
+| Column | Type | Meaning |
+|---|---|---|
+| `players` | integer, 2–9 | players at the table |
+| `rank` | integer | the hand's rank at this table size, 1 = strongest |
+| `hand` | text | hand class: `AA` (pair), `AKs` (suited), `AKo` (offsuit) |
+| `equity_pct` | number | equity in percent: pots won plus the share of split pots |
+| `win_pct` | number | percent of deals won outright |
+| `tie_pct` | number | percent of deals in which it split the pot |
+| `margin95_pct` | number | 95% margin of error of `equity_pct`, in percentage points |
+| `deals` | integer | deals simulated for this row |
+
+**"Someone behind" files** (`holdem-behind.csv`, `short-deck-behind.csv`):
+
+| Column | Type | Meaning |
+|---|---|---|
+| `players` | integer, 2–9 | players at the table |
+| `hand` | text | your hand class |
+| `players_behind` | integer, 1 to players − 1 | players still to act after you |
+| `someone_behind_better_pct` | number | the chance, in percent, that at least one of them holds a better hand |
 
 ## What the numbers mean
 
@@ -101,7 +132,7 @@ Releases: bump the version in `package.json`, push a `vX.Y.Z` tag, and GitHub Ac
 
 ## Licence
 
-MIT. Use the numbers anywhere; a link back to this repository or to the [chart](https://holdemforge.com/poker-starting-hand-chart/) is appreciated.
+MIT. Use the numbers anywhere; a link back to this repository or to the [chart](https://holdemforge.com/poker-starting-hand-chart/) is appreciated. To cite the data, use [`CITATION.cff`](CITATION.cff) or GitHub's “Cite this repository” button.
 
 ---
 

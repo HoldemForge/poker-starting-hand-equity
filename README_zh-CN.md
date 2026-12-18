@@ -30,6 +30,17 @@
 
 *德州扑克胜率（%），按牌桌人数。169 手起手牌全部在数据文件里。*
 
+<p><img src="docs/holdem-equity-9.svg" alt="德州扑克 169 手起手牌翻牌前全下胜率热力图，九人桌" width="750"></p>
+
+*热力图（九人桌）：颜色越深，这手牌在该人数下越强；对角线右上是同花，左下是不同花。用 `npm run heatmap` 重画。*
+
+<details>
+<summary>两人桌热力图</summary>
+
+<p><img src="docs/holdem-equity-2.svg" alt="德州扑克 169 手起手牌翻牌前全下胜率热力图，两人桌" width="750"></p>
+
+</details>
+
 ## 里面有什么
 
 | 文件 | 内容 |
@@ -40,7 +51,27 @@
 | `data/raw/*.json` | 脚本的完整输出，没有四舍五入 |
 | `scripts/compute.mjs` | 生成这些数据的脚本 |
 
-胜率文件的列：`players, rank, hand, equity_pct, win_pct, tie_pct, margin95_pct, deals`（人数、排名、手牌、胜率、赢、平分、95% 误差、模拟局数），每种人数里按从强到弱排。「后面有人更强」文件的列：`players, hand, players_behind, someone_behind_better_pct`（人数、手牌、后面还有几人、至少一人更强的概率）。
+**胜率文件**（`holdem-equity.csv`、`short-deck-equity.csv`）：每种人数、每手牌一行，同一人数里按从强到弱排。
+
+| 列 | 类型 | 含义 |
+|---|---|---|
+| `players` | 整数，2～9 | 牌桌人数 |
+| `rank` | 整数 | 这手牌在该人数下的排名，1 最强 |
+| `hand` | 文本 | 起手牌类别：`AA`（对子）、`AKs`（同花）、`AKo`（不同花） |
+| `equity_pct` | 数字 | 胜率（%）：赢下的底池加上分池分到的份额 |
+| `win_pct` | 数字 | 独赢的局数占比（%） |
+| `tie_pct` | 数字 | 分池的局数占比（%） |
+| `margin95_pct` | 数字 | `equity_pct` 的 95% 误差（百分点） |
+| `deals` | 整数 | 这一行模拟的局数 |
+
+**「后面有人更强」文件**（`holdem-behind.csv`、`short-deck-behind.csv`）：
+
+| 列 | 类型 | 含义 |
+|---|---|---|
+| `players` | 整数，2～9 | 牌桌人数 |
+| `hand` | 文本 | 你的起手牌类别 |
+| `players_behind` | 整数，1 到人数 − 1 | 你后面还没行动的人数 |
+| `someone_behind_better_pct` | 数字 | 其中至少一人拿着更好的牌的概率（%） |
 
 ## 这些数是什么意思
 
@@ -101,7 +132,7 @@ git diff --stat data/                # 没有任何变化：数字逐字节相�
 
 ## 许可
 
-MIT。数据随便用；如果方便，请附上这个仓库或[胜率表](https://holdemforge.com/zh/poker-starting-hand-chart/)的链接。
+MIT。数据随便用；如果方便，请附上这个仓库或[胜率表](https://holdemforge.com/zh/poker-starting-hand-chart/)的链接。要引用这份数据，请用 [`CITATION.cff`](CITATION.cff)，或点 GitHub 页面右侧的「Cite this repository」。
 
 ---
 

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset in your work, please cite it as below."
+title: "poker-starting-hand-equity: preflop all-in equity of every Texas Hold'em and Short Deck starting hand at 2 to 9 players"
+type: dataset
+authors:
+  - name: HoldemForge
+    website: "https://holdemforge.com"
+version: 1.0.2
+date-released: "2026-12-15"
+license: MIT
+repository-code: "https://github.com/HoldemForge/poker-starting-hand-equity"
+url: "https://holdemforge.com/poker-starting-hand-chart/"
+abstract: >-
+  Preflop all-in equity of all 169 Texas Hold'em and 81 Short Deck starting hands at 2 to 9
+  players, each within a 95% margin of ±0.05 percentage points, plus the chance that at least
+  one player still to act holds a better hand. Computed by Monte Carlo simulation with fixed
+  seeds using the holdem-core library; the included script reproduces the files exactly.
+keywords:
+  - poker
+  - texas-holdem
+  - short-deck
+  - starting-hands
+  - preflop
+  - equity
+  - dataset
